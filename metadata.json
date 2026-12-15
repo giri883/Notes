@@ -1,0 +1,8 @@
+{
+  "name": "MyNotes",
+  "description": "A secure, full-stack personal notes management application with user authentication, MongoDB persistence, and instant search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
